@@ -651,15 +651,18 @@
     - 'Ben Aitchison'
     - 'Robert Hunt'
   hours: Office
-- name: PrimoWireless
-  link: http://primowireless.co.nz
+- name: Primo
+  link: http://primo.nz
+  peeringdb_ids:
+    - 7958
   domains:
-    - 'primowireless.co.nz'
     - 'primo.nz'
+  asns:
+    - 132255
   phone_numbers:
     - '+64 6 7566620'
   emails:
-    - 'noc@staff.primowireless.co.nz'
+    - 'noc@primo.nz'
 - name: Prodigi Technology Services Ltd
   aliases:
     - Prodigi
